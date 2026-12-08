@@ -126,3 +126,9 @@ GE.bake(eso)
 ## License
 
 GPL-3.0-or-later (see `LICENSE`). Copyright 2026 Phrenosynthe.
+
+## Forks and improved versions
+
+Improved versions, forks and ports are welcome and encouraged. The license lets you change and share Gulp freely, as long as what you
+share stays under GPL-3.0-or-later with its source. Please carry the credit forward: Gulp by Phrenosynthe, written mostly by Gemini 4
+Neon (Google), with the classic bulge module and an editor's pass by Claude (Anthropic).
