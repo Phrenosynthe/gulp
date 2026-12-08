@@ -1,0 +1,19 @@
+schema_version = "1.0.0"
+
+id = "gulp"
+version = "2.0.0"
+name = "Gulp"
+tagline = "Anatomical swallowing, peristalsis, stomach and digestion"
+maintainer = "Phrenosynthe"
+type = "add-on"
+website = "https://github.com/Phrenosynthe/gulp"
+tags = ["Animation", "Physics", "Rigging"]
+blender_version_min = "5.1.0"
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 Phrenosynthe"]
+
+[permissions]
+files = "Writes cloth caches and an optional heartbeat WAV"
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "/.git/", "/media/", "/.gitignore", "*.zip"]
