@@ -27,8 +27,8 @@ import bpy
 import bmesh
 import numpy as np
 from mathutils import Vector
-from gulp_common import smoothstep as _sm, gauss as _gauss
-import gulp_common as GC
+from .gulp_common import smoothstep as _sm, gauss as _gauss
+from . import gulp_common as GC
 
 
 

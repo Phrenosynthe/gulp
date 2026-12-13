@@ -1,16 +1,13 @@
-"""Gulp: anatomical swallowing, internal tract and digestion toolkit for Blender (driven from Python).
-Enabling the extension puts its modules on sys.path: `import gulp_tongue as GT`, `import gulp_stomach as GS`, ... (see README.md)."""
-import os
-import sys
+"""Gulp: anatomical swallowing, peristalsis, stomach and digestion for Blender.
 
-_HERE = os.path.dirname(os.path.abspath(__file__))
+Gulp is driven from Python. Its modules import from this package, e.g.
+`from bl_ext.blender_org.gulp import gulp_tongue as GT` (see README.md).
+"""
 
 
 def register():
-    if _HERE not in sys.path:
-        sys.path.insert(0, _HERE)
+    pass
 
 
 def unregister():
-    if _HERE in sys.path:
-        sys.path.remove(_HERE)
+    pass

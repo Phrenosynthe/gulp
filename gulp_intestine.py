@@ -29,7 +29,7 @@ import bpy
 import bmesh
 import numpy as np
 from mathutils import Vector
-import gulp_common as GC
+from . import gulp_common as GC
 
 
 # ---------------------------------------------------------------------------

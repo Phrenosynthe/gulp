@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.1
+- Packaging: the extension no longer changes `sys.path`. The modules import each other relatively, and scripts import them from the
+  extension package (`from bl_ext.blender_org.gulp import gulp_tongue as GT`, see README).
+
 ## 2.0.0
 - First public release as a Blender extension (Blender 5.1+).
 - Modules: tongue and rear mouth, pharynx/epiglottis/esophagus with the external neck bulge, J-stomach with distension and belly coupling, BioFluidFX

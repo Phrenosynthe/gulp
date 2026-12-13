@@ -9,7 +9,7 @@
 #   ST.open_gate(T, frame)                                                             # the swallow
 import bpy, math
 from mathutils import Vector
-import gulp_common as GC
+from . import gulp_common as GC
 REF_HEAD = (0.0055, 1.5111)   # the reference character's rest head bone (y, z) in its armature space: CENTRE was measured on it
 # the centreline in the reference rest pose (armature space), with the tube's half-widths (side, up-down) and the bones each ring follows
 CENTRE = [  # (y, z), (rx, rz), {bone: weight}

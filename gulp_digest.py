@@ -18,7 +18,7 @@ through a physically coupled dissolution sequence driven by `DigestProgress` in 
   4. Active Effervescent Fizz & Rising Emulsion Micro-Bubbles ringed around the dissolving margin.
 
 Quick Usage:
-  import gulp_digest as GD
+  from bl_ext.blender_org.gulp import gulp_digest as GD
 
   dh = GD.attach_digest_target(
       target_objs=objs,
@@ -40,9 +40,9 @@ import bmesh
 import numpy as np
 from mathutils import Vector, Matrix
 
-import gulp_biofluid as GBF
-from gulp_common import smoothstep as _sm
-import gulp_common as GC
+from . import gulp_biofluid as GBF
+from .gulp_common import smoothstep as _sm
+from . import gulp_common as GC
 
 
 

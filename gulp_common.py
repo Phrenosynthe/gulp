@@ -1,16 +1,9 @@
 """gulp_common.py -- small helpers shared by the Gulp modules (editor's pass, Dec 6 2026).
 
-Importing it puts the Gulp folder on sys.path, which every module that pushes skin needs. Nothing here builds anything by itself.
+Nothing here builds anything by itself.
 """
-import os
-import sys
 import math
 import bpy
-
-_THIS = os.path.dirname(os.path.abspath(__file__))
-for _p in (_THIS,):
-    if os.path.isdir(_p) and _p not in sys.path:
-        sys.path.insert(0, _p)
 
 
 def smoothstep(x):

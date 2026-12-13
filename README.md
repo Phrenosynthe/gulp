@@ -57,14 +57,15 @@ hh = GH.build_anatomical_heart(location=heart_pos, power_absorbed=True)   # SA -
 ## Install
 
 Blender 5.1 or newer: *Edit > Preferences > Get Extensions > Install from Disk...* and pick the `gulp-<version>.zip` from the Releases page (or build it with
-`blender --command extension build` in this folder). Enabling the extension puts the Gulp modules on Python's path, so scripts and the Python console can
-`import gulp_stomach as GS` and so on. Gulp 2.0 has no panels yet: it is driven from Python, as below. A sidebar panel is planned for 2.1.
+`blender --command extension build` in this folder). Gulp 2.0 has no panels yet: it is driven from Python, as below. A sidebar panel is planned for 2.1.
+Once enabled, its modules import from the extension's package: `bl_ext.blender_org.gulp` when installed from extensions.blender.org,
+`bl_ext.user_default.gulp` when installed from disk. The examples below use the first.
 
 ## Quick Usage
 
 ### 1. Muscular Hydrostat Tongue + Saliva
 ```python
-import gulp_tongue as GT
+from bl_ext.blender_org.gulp import gulp_tongue as GT
 
 h = GT.attach(rig, mouth, body=body, f0=1, f1=240,
               saliva_style='thin', upgrade_macro_texture=True)
@@ -78,7 +79,7 @@ GT.update_saliva(h, frame=frame, saliva_style='thin', cam_obj=cam)
 
 ### 2. Double-Walled Hydrostatic Cortical J-Stomach + Gastric Juice Variety
 ```python
-import gulp_stomach as GS
+from bl_ext.blender_org.gulp import gulp_stomach as GS
 
 h = GS.attach(stomach_mesh, bolus=bolus_obj,
               fluid_variety='amber_gastric',  # or 'fasting_clear', 'chyme_chunky'
@@ -97,7 +98,7 @@ GS.set_palette(h, 'vivid')   # switch the wall colour any time (or pass an (r, g
 
 ### 3. Esophagus + Bolus Schedule
 ```python
-import gulp_esophagus as GE
+from bl_ext.blender_org.gulp import gulp_esophagus as GE
 
 # Pass explicit mouth_exit/cardia_pt, OR pass rig=rig with mouth_exit=None, cardia_pt=None to derive from bones:
 eso = GE.attach(bolus=bolus_obj, mouth_exit=(0.0, -0.035, 1.504), cardia_pt=(0.0, 0.008, 1.225), f0=1, f1=320)

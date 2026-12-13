@@ -20,8 +20,8 @@ import bmesh
 import numpy as np
 from mathutils import Vector, Quaternion
 
-import gulp_common as GC   # puts the Gulp folder on sys.path
-import gulp_biofluid as GBF
+from . import gulp_common as GC
+from . import gulp_biofluid as GBF
 
 
 # ===========================================================================

@@ -20,9 +20,9 @@ import numpy as np
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
 
-import gulp_common as GC   # puts the Gulp folder on sys.path
-import gulp_biofluid as GBF
-import gulp_contact_push as CP
+from . import gulp_common as GC
+from . import gulp_biofluid as GBF
+from . import gulp_contact_push as CP
 
 
 # ===========================================================================

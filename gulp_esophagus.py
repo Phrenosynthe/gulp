@@ -24,9 +24,9 @@ import bmesh
 import numpy as np
 from mathutils import Vector, Euler
 
-import gulp_common as GC   # puts the Gulp folder on sys.path
+from . import gulp_common as GC
 
-import gulp_contact_push as CP
+from . import gulp_contact_push as CP
 
 
 # ---------------------------------------------------------------------------

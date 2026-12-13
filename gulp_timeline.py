@@ -29,8 +29,8 @@ Example (a character digesting a swallowed snake in bed, 25.0s night-to-morning)
     st = tl.eval(t_s)
 """
 from dataclasses import dataclass
-import gulp_common as GC
-from gulp_common import smoothstep as _sm
+from . import gulp_common as GC
+from .gulp_common import smoothstep as _sm
 
 
 @dataclass
@@ -74,7 +74,7 @@ class GulpCycleTimeline:
             self.esophagus_s = GC.ESO_HANG_S + GC.ESO_PHARYNX_S + GC.ESO_TRANSIT_S
         if self.burp_dur_s is None:
             try:
-                from gulp_burp import BURP_PRESETS
+                from .gulp_burp import BURP_PRESETS
                 self.burp_dur_s = float(BURP_PRESETS.get(self.burp_preset, BURP_PRESETS['casual_open'])['duration_s'])
             except Exception:
                 self.burp_dur_s = 1.35
